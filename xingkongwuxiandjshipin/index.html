@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空无限dj视频_震场电音混剪_高清DJ现场资源</title>
+<meta name="description" content="星空无限dj视频提供热门电音混剪、酒吧现场与车载DJ歌单，高清流畅播放，支持分类筛选与收藏分享，每晚更新。">
+<meta name="keywords" content="星空无限dj视频,DJ视频,电音混剪,酒吧现场,DJ现场">
+<meta property="og:title" content="星空无限dj视频频道">
+<meta property="og:description" content="精选星空无限dj视频，覆盖酒吧现场、车载串烧与派对混剪，高清流畅。">
+<meta name="theme-color" content="#0b1026">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#4f6bff;
+  --brand-2:#7b5cff;
+  --accent:#25d0c4;
+  --ink:#12162b;
+  --ink-2:#2c3450;
+  --muted:#5f678a;
+  --line:rgba(79,107,255,.16);
+  --bg:#f4f6ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(24,34,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1100px 600px at 12% -10%, rgba(79,107,255,.16), transparent 60%),
+    radial-gradient(900px 520px at 100% 0%, rgba(37,208,196,.14), transparent 55%),
+    var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1rem,4vw,2rem)}
+
+/* 顶部通栏 */
+.topbar{
+  background:linear-gradient(120deg,#0b1026,#1b2450 55%,#2b1f6b);
+  color:#e9edff;
+  font-size:.85rem;
+  padding:.5rem 0;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap}
+.topbar strong{color:#9fe6ff;font-weight:600}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.82);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;min-height:70px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.01em}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;box-shadow:0 6px 18px rgba(79,107,255,.35)
+}
+.logo span{background:linear-gradient(90deg,#26306b,#4f6bff);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav.menu{margin-left:auto}
+nav.menu ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav.menu a{
+  display:block;padding:.55rem .85rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:.22s ease
+}
+nav.menu a:hover,nav.menu a:focus-visible{background:rgba(79,107,255,.10);color:var(--brand)}
+nav.menu a[aria-current="true"]{background:linear-gradient(120deg,rgba(79,107,255,.14),rgba(37,208,196,.14));color:#2b2f77;font-weight:700}
+.nav-cta{
+  padding:.55rem 1.05rem;border-radius:999px;border:0;color:#fff;font-weight:600;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  box-shadow:0 8px 20px rgba(79,107,255,.34);transition:.22s ease
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(79,107,255,.42)}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  width:44px;height:44px;border-radius:12px;color:var(--ink-2);
+}
+.burger span{display:block;width:20px;height:2px;background:currentColor;margin:4px auto;border-radius:2px;transition:.2s}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;color:#eef1ff;
+  background:
+    linear-gradient(150deg,rgba(9,13,34,.94),rgba(23,30,72,.86) 52%,rgba(48,30,110,.88)),
+    radial-gradient(circle at 78% 22%,rgba(37,208,196,.35),transparent 46%),
+    #0b1026;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(2px 2px at 20% 30%,rgba(255,255,255,.7),transparent),
+    radial-gradient(2px 2px at 70% 15%,rgba(255,255,255,.55),transparent),
+    radial-gradient(1.5px 1.5px at 45% 70%,rgba(159,230,255,.7),transparent),
+    radial-gradient(1.5px 1.5px at 85% 62%,rgba(255,255,255,.5),transparent);
+  opacity:.85;
+}
+.hero-inner{
+  position:relative;z-index:2;padding:clamp(3rem,8vw,5.2rem) 0 clamp(3rem,7vw,4.6rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3rem);align-items:center
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;color:#9fe6ff;background:rgba(159,230,255,.10);
+  border:1px solid rgba(159,230,255,.28);padding:.32rem .8rem;border-radius:999px;margin-bottom:1.1rem
+}
+h1{font-size:clamp(1.9rem,4.6vw,3.05rem);line-height:1.22;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+h1 em{font-style:normal;background:linear-gradient(90deg,#9fe6ff,#7b5cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#c8d1f5;max-width:38em;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.8rem 1.5rem;
+  font-weight:600;border:1px solid transparent;transition:.22s ease
+}
+.btn-primary{background:linear-gradient(120deg,#4f6bff,#7b5cff);color:#fff;box-shadow:0 12px 28px rgba(79,107,255,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(79,107,255,.5)}
+.btn-ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.28);color:#eef1ff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.01em}
+.hero-stats span{font-size:.82rem;color:#a9b4dd}
+
+.hero-art{
+  position:relative;border-radius:24px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(4,8,28,.55);
+  background:linear-gradient(140deg,#2a3370,#0b1026)
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;opacity:.92}
+.hero-art .badge{
+  position:absolute;left:14px;bottom:14px;right:14px;display:flex;justify-content:space-between;
+  gap:.6rem;align-items:center;background:rgba(9,13,34,.72);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:.6rem .85rem;font-size:.85rem
+}
+.hero-art .badge b{color:#9fe6ff}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:60ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{font-size:.8rem;letter-spacing:.2em;color:var(--brand);font-weight:700;text-transform:uppercase}
+h2{font-size:clamp(1.45rem,3vw,2rem);margin:.35rem 0 .6rem;line-height:1.3;font-weight:800}
+h3{font-size:1.08rem;margin:0 0 .4rem;font-weight:700}
+.sec-head p{color:var(--muted);margin:0}
+
+/* 筛选项 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;font-weight:500;transition:.2s ease
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent;
+  box-shadow:0 8px 18px rgba(79,107,255,.28)
+}
+.search{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem 1rem;min-width:min(320px,100%)
+}
+.search input{border:0;background:transparent;outline:0;font-size:.92rem;width:100%;color:var(--ink)}
+.search button{
+  border:0;border-radius:999px;padding:.42rem 1rem;color:#fff;font-weight:600;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));font-size:.86rem
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.5rem);grid-template-columns:repeat(auto-fit,minmax(268px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(24,34,90,.16);border-color:rgba(79,107,255,.4)}
+.card .thumb{position:relative;overflow:hidden;background:#0b1026}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.07)}
+.card .tagline{
+  position:absolute;top:12px;left:12px;font-size:.76rem;font-weight:700;letter-spacing:.04em;
+  color:#0b1026;background:#9fe6ff;border-radius:999px;padding:.2rem .7rem
+}
+.card .dur{
+  position:absolute;right:12px;bottom:12px;font-size:.76rem;color:#fff;
+  background:rgba(9,13,34,.7);border-radius:8px;padding:.15rem .5rem
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font-size:.84rem;color:var(--muted)}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#f7f8ff;
+  color:var(--ink-2);border-radius:999px;padding:.32rem .75rem;font-size:.83rem;transition:.2s ease
+}
+.act:hover{border-color:var(--brand);color:var(--brand);background:#fff}
+.act.on{background:linear-gradient(120deg,rgba(79,107,255,.16),rgba(37,208,196,.16));border-color:rgba(79,107,255,.45);color:#2b2f77;font-weight:700}
+.act.liked{color:#d43a6b;border-color:rgba(212,58,107,.4);background:rgba(212,58,107,.08);font-weight:700}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius)
+}
+
+/* 解析两列 */
+.split{display:grid;gap:clamp(1.2rem,3vw,2.4rem);grid-template-columns:1.05fr .95fr;align-items:center}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.3rem,3vw,2rem);
+  box-shadow:var(--shadow)
+}
+.panel h3{margin-top:0}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.75rem}
+.feature-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.feature-list i{
+  flex:0 0 auto;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;
+  background:linear-gradient(130deg,rgba(79,107,255,.18),rgba(37,208,196,.22));color:#2b2f77;
+  font-size:.75rem;font-style:normal;font-weight:800
+}
+.figure{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);position:relative}
+.figure img{aspect-ratio:5/4;object-fit:cover}
+.figure figcaption{
+  position:absolute;inset:auto 0 0 0;padding:.9rem 1rem;color:#eef1ff;font-size:.85rem;
+  background:linear-gradient(180deg,transparent,rgba(9,13,34,.86))
+}
+
+/* 时间线 */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tl-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:14px;padding:1rem 1.1rem}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.03em}
+.tl-item p{margin:.3rem 0 0;font-size:.92rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+details.qa{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;box-shadow:0 6px 18px rgba(24,34,90,.06)}
+details.qa summary{
+  cursor:pointer;padding:.9rem 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"＋";color:var(--brand);font-weight:700;transition:.2s}
+details.qa[open] summary::after{content:"－"}
+details.qa p{margin:0 0 1rem;color:var(--muted);font-size:.94rem}
+
+/* 页脚 */
+footer.site{
+  background:linear-gradient(160deg,#0b1026,#1a2250 60%,#241b5e);color:#c8d1f5;
+  padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem
+}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;font-weight:700}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer.site a:hover{color:#9fe6ff}
+.foot-brand p{font-size:.9rem;max-width:36ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#96a2cf
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);z-index:60;
+  width:46px;height:46px;border-radius:14px;border:1px solid rgba(79,107,255,.3);
+  background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s ease;display:grid;place-items:center
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:linear-gradient(120deg,var(--brand),var(--brand-2));color:#fff}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:#12162b;color:#fff;padding:.65rem 1.1rem;border-radius:12px;font-size:.88rem;
+  box-shadow:0 14px 32px rgba(4,8,28,.4);opacity:0;pointer-events:none;transition:.25s ease
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .burger{display:block}
+  nav.menu{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 18px 34px rgba(24,34,90,.12);
+    display:none;padding:.6rem clamp(1rem,4vw,2rem) 1rem
+  }
+  nav.menu.open{display:block}
+  nav.menu ul{flex-direction:column;gap:.2rem}
+  nav.menu a{padding:.7rem .8rem}
+  .nav-cta{display:none}
+  .search{margin-left:0;width:100%}
+  .hero-stats div{min-width:80px}
+  .hero-stats b{font-size:1.3rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>每晚 20:00 更新 · 星空无限dj视频精选电音现场</span>
+    <span>更新日期 <strong>2026/12/24</strong></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="星空无限dj视频首页">
+      <span class="dot">★</span><span>星空无限dj视频</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <ul>
+        <li><a href="#videos" aria-current="true">视频精选</a></li>
+        <li><a href="#charts">本周热播榜</a></li>
+        <li><a href="#scene">现场解析</a></li>
+        <li><a href="#guide">收听指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="nav-cta" id="shareBtn" type="button">分享频道</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">STARLIGHT DJ · 电音现场</span>
+        <h1 id="hero-title">星空无限dj视频，把夜晚的节拍放到<em>无限远</em></h1>
+        <p class="lead">这里收录酒吧驻场、户外音乐节与车载串烧的高清现场片段。每一段星空无限dj视频都保留了真实调音台的低频冲击与人群合唱，适合夜间通勤、派对预热与健身节奏参考，夜夜更新，随时开播。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">查看全部视频</a>
+          <a class="btn btn-ghost" href="#guide">收听前必读</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,860+</b><span>条现场片段</span></div>
+          <div><b>96%</b><span>高清片源占比</span></div>
+          <div><b>20:00</b><span>每日更新时段</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=70"
+             alt="夜晚星空下DJ台灯光与电音现场的蓝紫色光束" width="1200" height="900" loading="eager">
+        <div class="badge">
+          <span>今晚主推 · <b>银河低频双set</b></span>
+          <span>128 BPM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Video Selection</span>
+        <h2 id="videos-title">星空无限dj视频精选合集</h2>
+        <p>按场景标签快速筛选：酒吧现场、车载串烧、派对混剪与星空主题演出。点击标签即可即时过滤，也可以输入歌名或艺人名检索。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="视频筛选与搜索">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="bar" aria-pressed="false" type="button">酒吧现场</button>
+        <button class="chip" data-filter="car" aria-pressed="false" type="button">车载串烧</button>
+        <button class="chip" data-filter="party" aria-pressed="false" type="button">派对混剪</button>
+        <button class="chip" data-filter="star" aria-pressed="false" type="button">星空主题</button>
+        <form class="search" id="searchForm" role="search" autocomplete="off">
+          <input id="searchInput" type="search" placeholder="搜索歌名 / 艺人 / 场景" aria-label="搜索星空无限dj视频">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid" id="videoGrid">
+
+        <article class="card" data-cat="bar" data-key="银河低频 夜航 dj arv">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1571266028243-d220c9c3b2d2?auto=format&fit=crop&w=800&q=70"
+                 alt="酒吧现场DJ在调音台前调制星空无限dj视频的蓝紫色灯光" width="800" height="500" loading="lazy">
+            <span class="tagline">酒吧现场</span>
+            <span class="dur">58:20</span>
+          </div>
+          <div class="card-body">
+            <h3>银河低频 · 夜航双set</h3>
+            <p>凌晨时段的慢起势渐进段落，鼓组干净、贝斯线稳定，适合作为整晚演出的开场章节。</p>
+            <div class="card-meta">
+              <span>DJ Arv · 124 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="1832" aria-pressed="false">♥ 1,832</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="car" data-key="夜色公路 车载串烧 慢摇">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70"
+                 alt="车载音响与夜间公路上的星空无限dj视频串烧播放场景" width="800" height="500" loading="lazy">
+            <span class="tagline">车载串烧</span>
+            <span class="dur">42:05</span>
+          </div>
+          <div class="card-body">
+            <h3>夜色公路 · 慢摇串烧</h3>
+            <p>以中低音量适配车内声场，转场留出两秒呼吸间隔，长途驾驶不易疲劳。</p>
+            <div class="card-meta">
+              <span>Mixer K · 118 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="1467" aria-pressed="false">♥ 1,467</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="star" data-key="星轨 光年 星空主题 演出">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="星空主题演出中的银河光轨与星空无限dj视频舞台装置" width="800" height="500" loading="lazy">
+            <span class="tagline">星空主题</span>
+            <span class="dur">1:06:40</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨漫游 · 光年现场</h3>
+            <p>把星轨延时与电音节拍同步剪辑，段落推进像一次从城市到星空的夜行。</p>
+            <div class="card-meta">
+              <span>DJ Nora · 126 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="2548" aria-pressed="false">♥ 2,548</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="party" data-key="派对 混剪 开场 高能">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=800&q=70"
+                 alt="派对混剪中舞池人群随星空无限dj视频的高能与声欢呼" width="800" height="500" loading="lazy">
+            <span class="tagline">派对混剪</span>
+            <span class="dur">35:12</span>
+          </div>
+          <div class="card-body">
+            <h3>开场高能 · 万人合唱片段</h3>
+            <p>取样自户外音乐节三场演出，人声合唱与重音落点对齐，用于活动热场效果直接。</p>
+            <div class="card-meta">
+              <span>Team Vega · 132 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="1975" aria-pressed="false">♥ 1,975</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bar" data-key="黑胶 暖场 慢拍 酒吧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70"
+                 alt="暖场时段试听黑胶与星空无限dj视频慢拍章节的设备特写" width="800" height="500" loading="lazy">
+            <span class="tagline">酒吧现场</span>
+            <span class="dur">49:30</span>
+          </div>
+          <div class="card-body">
+            <h3>柔光暖场 · 慢拍四十分钟</h3>
+            <p>以灵魂乐与放克的采样为骨架，适合客流入店前的低强度铺垫时段。</p>
+            <div class="card-meta">
+              <span>DJ Mio · 112 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="1123" aria-pressed="false">♥ 1,123</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="car" data-key="高速 车载 深潜 低音">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=800&q=70"
+                 alt="夜间高速行驶中的车载深潜低音星空无限dj视频播放界面" width="800" height="500" loading="lazy">
+            <span class="tagline">车载串烧</span>
+            <span class="dur">51:48</span>
+          </div>
+          <div class="card-body">
+            <h3>深潜低音 · 高速夜航</h3>
+            <p>低频经过压缩控制，长时间播放不轰头，章节切换处保留明确提示音。</p>
+            <div class="card-meta">
+              <span>Mixer K · 120 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="1389" aria-pressed="false">♥ 1,389</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="star" data-key="流星 空灵 星空 混剪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+                 alt="空灵氛围的星空无限dj视频混剪与林间夜空星点画面" width="800" height="500" loading="lazy">
+            <span class="tagline">星空主题</span>
+            <span class="dur">28:16</span>
+          </div>
+          <div class="card-body">
+            <h3>流星空灵 · 氛围切片</h3>
+            <p>以氛围合成器与弱拍节奏为主，适合冥想式收听与安静夜晚的单人时间。</p>
+            <div class="card-meta">
+              <span>DJ Nora · 104 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="986" aria-pressed="false">♥ 986</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="party" data-key="跨年 倒计时 派对 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=800&q=70"
+                 alt="跨年倒计时派对中人群观看星空无限dj视频大屏现场" width="800" height="500" loading="lazy">
+            <span class="tagline">派对混剪</span>
+            <span class="dur">44:33</span>
+          </div>
+          <div class="card-body">
+            <h3>跨年倒计时 · 终章爆点</h3>
+            <p>三分钟倒计时后连推四段高能切片，是年末活动与生日派对的收尾选择。</p>
+            <div class="card-meta">
+              <span>Team Vega · 130 BPM</span>
+              <div class="actions">
+                <button class="act like" type="button" data-n="2210" aria-pressed="false">♥ 2,210</button>
+                <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty" id="emptyState">没有找到匹配的星空无限dj视频，试试「现场」「车载」或「星空」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="charts" aria-labelledby="charts-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Weekly Chart</span>
+        <h2 id="charts-title">本周热播榜与更新动态</h2>
+        <p>榜单依据站内播放完成率、收藏数与分享次数综合排序，每周一凌晨刷新一次。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-24">12月24日 · 今日更新</time>
+          <p>《银河低频 · 夜航双set》新增夜间舞池段落版本，低频下潜更明显，适合大型场地。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-19">12月19日 · 榜单变动</time>
+          <p>《星轨漫游 · 光年现场》连续两周位居第一，星空主题片单点击数环比上升约 18%。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-12">12月12日 · 片源升级</time>
+          <p>车载串烧系列统一重制为高码率版本，手机外放与耳机两种模式下都可正常解析。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-12-05">12月05日 · 场景扩充</time>
+          <p>新增酒吧暖场与跨年倒计时两类标签，方便按演出时段快速定位合适的星空无限dj视频。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap split">
+      <div class="panel">
+        <span class="eyebrow">Live Scene</span>
+        <h2 id="scene-title" style="font-size:clamp(1.4rem,2.6vw,1.85rem)">现场解析：一条好听的DJ视频从哪来</h2>
+        <p style="color:var(--muted)">星空无限dj视频的成片通常由三部分组成：原始演出录音、同步机位画面与后期母带处理。我们坚持不使用过度合成的假鼓组，保留现场的环境噪声，让观看时能听到调音台的呼吸。</p>
+        <ul class="feature-list">
+          <li><i>1</i><span><strong>选曲与编排</strong>：先确定段落情绪，再按 BPM 差控制在 3 以内衔接，避免突跳。</span></li>
+          <li><i>2</i><span><strong>声场处理</strong>：低频单独压缩，人声频段轻推，让手机外放也能听清旋律。</span></li>
+          <li><i>3</i><span><strong>画面同步</strong>：以军鼓落点对剪辑点，灯光明暗变化与段落推进同步。</span></li>
+          <li><i>4</i><span><strong>成片校验</strong>：多设备试听，确保小音箱、耳机与车载系统均无爆音。</span></li>
+        </ul>
+      </div>
+      <figure class="figure">
+        <img src="https://images.unsplash.com/photo-1499415479124-43c32433a620?auto=format&fit=crop&w=1000&q=70"
+             alt="调音台推子与电音现场设备，星空无限dj视频后期母带处理场景" width="1000" height="800" loading="lazy">
+        <figcaption>现场录音与后期母带的衔接，决定了星空无限dj视频的最终听感</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Listening Guide</span>
+        <h2 id="guide-title">收听指南：如何挑到适合当下的一条</h2>
+        <p>不同时段的场景对节奏、音量和段落长度的要求差异很大，下面按常见使用场景给出建议，方便快速筛选。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>夜间通勤</h3>
+            <p>优先选择 100 至 118 BPM 的车载串烧，旋律线清晰、段落间隔明显，注意力更集中。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>派对预热</h3>
+            <p>先放暖场慢拍，再切高能混剪，声压逐步抬升，人群进入状态更自然。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>健身节奏</h3>
+            <p>选择 128 BPM 以上的稳定段落，重拍落点规整，适合器械训练时的计数配合。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>安静独处</h3>
+            <p>星空主题的氛围切片人声稀少、动态平缓，适合阅读或睡前半小时的放松收听。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于播放、收藏与更新时间的集中说明，点击问题即可展开。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>星空无限dj视频的更新频率是怎样的？</summary>
+          <p>每个自然日 20:00 前后更新一批片段，遇大型演出周末会追加临时更新。榜单每周一凌晨整体刷新。</p>
+        </details>
+        <details class="qa">
+          <summary>手机上观看会卡顿吗？</summary>
+          <p>站内图片与封面已做尺寸压缩并延迟加载，弱网环境下会优先呈现文字与封面，播放建议切换至 Wi-Fi 或 5G 网络。</p>
+        </details>
+        <details class="qa">
+          <summary>收藏的片子会保留吗？</summary>
+          <p>本页收藏状态在当前浏览器会话内可见，刷新后会重置；如需长期保留，可通过分享按钮把链接发给自己的设备。</p>
+        </details>
+        <details class="qa">
+          <summary>可以商用或用于活动播放吗？</summary>
+          <p>片源仅收录公开演出片段，用于活动前的试听选曲没有问题；正式演出请以现场设备实测结果与场地规范为准。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#top" class="logo" style="color:#fff"><span class="dot">★</span><span style="color:#fff">星空无限dj视频</span></a>
+        <p>专注电音现场与混剪内容的整理与分享，星空无限dj视频每日更新，覆盖酒吧、车载、派对与星空主题四类场景。</p>
+      </div>
+      <div>
+        <h4>频道导航</h4>
+        <ul>
+          <li><a href="#videos">视频精选</a></li>
+          <li><a href="#charts">本周热播榜</a></li>
+          <li><a href="#scene">现场解析</a></li>
+          <li><a href="#guide">收听指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>场景标签</h4>
+        <ul>
+          <li><a href="#videos">酒吧现场DJ</a></li>
+          <li><a href="#videos">车载电音串烧</a></li>
+          <li><a href="#videos">派对高能混剪</a></li>
+          <li><a href="#videos">星空主题演出</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星空无限dj视频 · 内容整理与分享</span>
+      <span>站点更新：2026/12/24 · 夜间时段持续维护</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"星空无限dj视频",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"星空无限dj视频提供热门电音混剪、酒吧现场与车载DJ歌单，高清流畅播放，支持分类筛选与收藏分享。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"星空无限dj视频频道",
+    "slogan":"把夜晚的节拍放到无限远"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+      menu.querySelectorAll('a').forEach(function(x){x.removeAttribute('aria-current')});
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  var toast = document.getElementById('toast'), timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('频道链接已复制，快去分享吧');
+      }, function(){ showToast('分享链接：' + location.href); });
+    } else {
+      showToast('分享链接：' + location.href);
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var empty = document.getElementById('emptyState');
+  var input = document.getElementById('searchInput');
+  var currentCat = 'all', currentKey = '';
+
+  function apply(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = currentCat === 'all' || card.dataset.cat === currentCat;
+      var key = (card.dataset.key || '') + ' ' + card.querySelector('h3').textContent;
+      var keyOK = !currentKey || key.toLowerCase().indexOf(currentKey) > -1;
+      var show = catOK && keyOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.filter;
+      apply();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    currentKey = input.value.trim().toLowerCase();
+    apply();
+    if(currentKey) showToast('已按「' + input.value.trim() + '」筛选');
+  });
+  input.addEventListener('input', function(){
+    currentKey = input.value.trim().toLowerCase();
+    apply();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var base = parseInt(btn.dataset.n, 10);
+      var n = liked ? base + 1 : base;
+      btn.textContent = '♥ ' + n.toLocaleString('en-US');
+      if(liked) showToast('已为这条星空无限dj视频点赞');
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
