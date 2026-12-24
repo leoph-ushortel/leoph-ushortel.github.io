@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成认动漫网站app_成认动漫在线观看_动漫追番移动平台</title>
+<meta name="description" content="成认动漫网站app是专注正版动漫与国漫追番的移动观影平台，提供新番日历、高清在线播放、离线缓存、弹幕互动与创作者社区，让每一次追番都有温度。">
+<meta name="keywords" content="成认动漫网站app,成认动漫在线观看,动漫追番移动平台,国漫新番,动漫高清播放">
+<meta name="theme-color" content="#1b2a6b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "成认动漫网站app",
+  "url": "https://www.chengren-anime.example/",
+  "description": "成认动漫网站app专注正版动漫在线观看与移动端追番体验，提供新番日历、离线缓存、弹幕互动与创作者社区。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.chengren-anime.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#141a33;
+  --ink-2:#3a4366;
+  --muted:#6b7494;
+  --brand:#1b2a6b;
+  --brand-2:#2f47a8;
+  --accent:#f2612d;
+  --accent-2:#ffb020;
+  --sky:#e8eeff;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --line:#dfe5f5;
+  --ok:#1e8e5a;
+  --radius:16px;
+  --shadow:0 12px 34px rgba(23,36,86,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--accent-2);color:#1b1300;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;letter-spacing:.01em;color:var(--brand);white-space:nowrap;}
+.logo-mark{
+  width:2.3rem;height:2.3rem;border-radius:.7rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--accent) 130%);
+  color:#fff;display:grid;place-items:center;font-size:1.15rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(27,42,107,.35);
+}
+.logo span{font-size:.62rem;font-weight:600;color:var(--muted);display:block;letter-spacing:.14em;}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.95rem;
+  color:var(--ink-2);font-weight:600;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--sky);color:var(--brand);}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.nav-actions{display:flex;align-items:center;gap:.55rem;}
+.search-box{position:relative;}
+.search-box input{
+  width:12rem;max-width:40vw;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.9rem;transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,71,168,.14);outline:none;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.58rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.93rem;cursor:pointer;transition:.22s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(242,97,45,.28);}
+.btn-primary:hover{background:#e0501c;transform:translateY(-1px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{background:var(--sky);color:var(--brand);}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:.45rem .6rem;cursor:pointer;font-size:1.05rem;color:var(--brand);}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1100px 520px at 12% 0%,#2f47a8 0%,transparent 60%),
+             linear-gradient(150deg,#141d4a 0%,#1b2a6b 45%,#3a2a72 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:38vw;height:38vw;
+  background:radial-gradient(circle,rgba(255,176,32,.28),transparent 62%);filter:blur(6px);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;padding:3.4rem 0 4rem;}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.8rem;font-weight:700;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p.lead{font-size:1.02rem;color:#d8e0ff;max-width:38rem;margin:0 0 1.5rem;}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.hero .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35);}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.16);}
+.stat b{display:block;font-size:1.45rem;font-weight:800;color:#fff;line-height:1.2;}
+.stat span{font-size:.78rem;color:#b9c4ee;letter-spacing:.04em;}
+.hero-visual{position:relative;}
+.phone{
+  position:relative;width:min(280px,80%);margin-inline:auto;border-radius:2rem;padding:.6rem;
+  background:linear-gradient(160deg,#ffffff 0%,#d9e2ff 100%);
+  box-shadow:0 30px 60px rgba(0,0,0,.45);
+  transform:rotate(2.5deg);transition:transform .5s;
+}
+.phone:hover{transform:rotate(0deg) translateY(-6px);}
+.phone-screen{border-radius:1.6rem;overflow:hidden;background:#0e1430;}
+.phone-screen img{aspect-ratio:9/16;object-fit:cover;width:100%;}
+.float-chip{
+  position:absolute;background:#fff;color:var(--ink);border-radius:.9rem;padding:.5rem .8rem;
+  font-size:.78rem;font-weight:700;box-shadow:var(--shadow);display:flex;align-items:center;gap:.45rem;
+}
+.float-chip i{width:.55rem;height:.55rem;border-radius:50%;background:var(--ok);display:inline-block;}
+.chip-1{top:8%;left:-6%;animation:bob 4.2s ease-in-out infinite;}
+.chip-2{bottom:14%;right:-8%;animation:bob 5s ease-in-out infinite .6s;}
+.chip-3{bottom:2%;left:4%;animation:bob 4.6s ease-in-out infinite 1.1s;}
+@keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(-9px);}}
+
+/* ---------- 通用区块 ---------- */
+section{padding:3.2rem 0;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem;}
+.sec-head h2{font-size:clamp(1.3rem,2.2vw,1.75rem);margin:0;font-weight:800;letter-spacing:.01em;}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.35rem;}
+.sec-head p{color:var(--muted);margin:.35rem 0 0;max-width:46rem;font-size:.95rem;}
+.alt{background:#fff;}
+
+/* ---------- 特色四宫格 ---------- */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.fcard{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .28s,box-shadow .28s,border-color .28s;position:relative;overflow:hidden;
+}
+.fcard::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--brand),var(--accent));opacity:0;transition:.28s;}
+.fcard:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d5ff;}
+.fcard:hover::before{opacity:1;}
+.fcard .icon{width:2.7rem;height:2.7rem;border-radius:.85rem;background:var(--sky);color:var(--brand);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.8rem;}
+.fcard h3{font-size:1.03rem;margin:0 0 .45rem;}
+.fcard p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* ---------- 新番日历 ---------- */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.anime-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.15rem;}
+.acard{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.acard:hover{transform:translateY(-7px);box-shadow:var(--shadow);}
+.acard .thumb{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--sky);}
+.acard .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.acard:hover .thumb img{transform:scale(1.06);}
+.tagline{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,26,51,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.score{
+  position:absolute;bottom:.7rem;right:.7rem;background:var(--accent-2);color:#2a1d00;
+  font-weight:800;font-size:.78rem;padding:.16rem .5rem;border-radius:.5rem;
+}
+.acard .body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.acard h3{font-size:1rem;margin:0;line-height:1.4;}
+.acard .meta{color:var(--muted);font-size:.82rem;}
+.acard .desc{color:var(--ink-2);font-size:.86rem;margin:0;flex:1;}
+.card-actions{display:flex;gap:.5rem;margin-top:.6rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:.7rem;padding:.34rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:var(--sky);}
+.mini.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.mini.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 0;font-size:.95rem;}
+
+/* ---------- 数据与介绍 ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.about-grid figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.about-grid figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.about-grid h2{font-size:clamp(1.3rem,2.2vw,1.7rem);margin:.4rem 0 .8rem;}
+.about-grid p{color:var(--ink-2);font-size:.96rem;}
+.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.4rem;}
+.metric{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.95rem 1.05rem;}
+.metric b{display:block;font-size:1.4rem;color:var(--brand);font-weight:800;line-height:1.25;}
+.metric span{font-size:.82rem;color:var(--muted);}
+
+/* ---------- 评论/动态 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.ncard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;transition:.28s;display:flex;flex-direction:column;}
+.ncard:hover{box-shadow:var(--shadow);transform:translateY(-5px);}
+.ncard .ncat{font-size:.75rem;font-weight:800;color:var(--accent);letter-spacing:.08em;}
+.ncard h3{font-size:1.02rem;margin:.4rem 0 .5rem;line-height:1.45;}
+.ncard p{color:var(--muted);font-size:.88rem;margin:0 0 .9rem;flex:1;}
+.ncard .foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--muted);}
+.linkbtn{background:none;border:none;color:var(--brand-2);font-weight:700;cursor:pointer;padding:.25rem .1rem;font-size:.85rem;font-family:inherit;}
+.linkbtn:hover{color:var(--accent);text-decoration:underline;}
+.comment-panel{
+  margin-top:.85rem;border-top:1px dashed var(--line);padding-top:.8rem;display:none;
+}
+.comment-panel.open{display:block;animation:fade .28s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(-6px);}to{opacity:1;transform:none;}}
+.comment-panel p{margin:0 0 .6rem;font-size:.86rem;color:var(--ink-2);}
+.comment-panel .who{font-weight:800;color:var(--brand);}
+
+/* ---------- 常见问题 ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:900px;margin-inline:auto;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq button{
+  width:100%;background:none;border:none;text-align:left;padding:1rem 1.15rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq button:hover{background:var(--sky);}
+.faq .plus{width:1.5rem;height:1.5rem;flex:0 0 auto;border-radius:50%;background:var(--sky);color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .25s,background .25s;}
+.faq.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .34s ease;}
+.faq.open .ans{max-height:16rem;}
+.faq .ans p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.9rem;}
+
+/* ---------- 订阅/CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#1b2a6b 0%,#2f47a8 60%,#4a3a8e 100%);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;position:relative;overflow:hidden;
+}
+.cta::before{content:"";position:absolute;inset:-40% -10% auto auto;width:26rem;height:26rem;background:radial-gradient(circle,rgba(255,176,32,.22),transparent 60%);}
+.cta h2{position:relative;font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .7rem;}
+.cta p{position:relative;color:#d6deff;max-width:44rem;margin:0 auto 1.5rem;font-size:.97rem;}
+.subscribe{position:relative;display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.subscribe input{
+  width:min(340px,80vw);padding:.72rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.subscribe input::placeholder{color:#c3cdf5;}
+.subscribe input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2);}
+.sub-msg{position:relative;margin-top:.9rem;font-size:.88rem;color:#ffe0a3;min-height:1.2rem;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#0f1738;color:#b8c2e6;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem;}
+.foot-grid a{color:#b8c2e6;}
+.foot-grid a:hover{color:var(--accent-2);}
+.foot-brand p{font-size:.88rem;line-height:1.7;max-width:24rem;}
+.foot-brand .logo{color:#fff;}
+.foot-brand .logo span{color:#8b98c7;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8b98c7;}
+
+/* ---------- 浮动控件 ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(27,42,107,.36);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);z-index:99;
+  background:rgba(20,26,51,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.3s;white-space:nowrap;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .anime-grid{grid-template-columns:repeat(3,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0 3rem;}
+  .hero-visual{order:-1;max-width:340px;margin-inline:auto;}
+  .about-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;margin-left:auto;}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.8rem 5vw 1.1rem;gap:.2rem;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(23,36,86,.1);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.65rem .8rem;}
+  .nav-actions{order:3;}
+  .search-box input{width:8.5rem;font-size:.85rem;}
+  .anime-grid{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .cta{padding:2rem 1.2rem;border-radius:18px;}
+  .float-chip{display:none;}
+  .to-top{right:.9rem;bottom:1rem;}
+}
+@media (max-width:480px){
+  .anime-grid{grid-template-columns:1fr;}
+  .metrics{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#home" aria-label="成认动漫网站app 首页">
+        <span class="logo-mark" aria-hidden="true">成</span>
+        <span>成认动漫网站app<span style="display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:.14em;">ANIME · APP</span></span>
+      </a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#schedule">新番日历</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#journal">追番动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索番剧 / 关键词" aria-label="搜索番剧">
+        </div>
+        <button class="btn btn-primary" id="topCta" type="button">下载App</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home" style="padding:0;">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">🔥 2026 冬春新番同步上线</span>
+        <h1>成认动漫网站app，把每一部好番装进<em>口袋</em></h1>
+        <p class="lead">成认动漫网站app是一款面向动漫爱好者的移动观影应用，聚合正版国漫、日漫与原创短片，支持高清在线观看、离线缓存、弹幕互动与追番提醒。无论通勤地铁还是睡前十分钟，打开成认动漫网站app，都能接上上次停下的那一帧。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroDownload" type="button">立即下载体验</button>
+          <a class="btn btn-ghost" href="#schedule">查看新番日历</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>4800+</b><span>正版番剧库</span></div>
+          <div class="stat"><b>1200万</b><span>注册追番用户</span></div>
+          <div class="stat"><b>4.8</b><span>应用商店评分</span></div>
+          <div class="stat"><b>24h</b><span>新番同步更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone">
+          <div class="phone-screen">
+            <img src="https://picsum.photos/seed/chengrenphone/720/1280" alt="成认动漫网站app移动端播放界面展示，竖屏呈现动漫番剧封面与播放控制栏" loading="lazy" width="720" height="1280">
+          </div>
+        </div>
+        <div class="float-chip chip-1"><i aria-hidden="true"></i>1080P 高清加载</div>
+        <div class="float-chip chip-2"><i aria-hidden="true"></i>离线缓存已就绪</div>
+        <div class="float-chip chip-3"><i aria-hidden="true"></i>追番提醒已开启</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Platform</span>
+          <h2>成认动漫网站app 的四个核心体验</h2>
+          <p>作为一个专注动漫在线观看的移动平台，成认动漫网站app把播放器的流畅度、片库的完整度与社区的温度放在同等重要的位置，让追番这件事变得更省心。</p>
+        </div>
+      </div>
+      <div class="grid-4">
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">▶</div>
+          <h3>秒开播放器</h3>
+          <p>自研分片预加载策略让成认动漫网站app在高并发时段依然保持低缓冲，拖动进度条也能迅速回到画面，边看边缓存下一集。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">📚</div>
+          <h3>正版片库</h3>
+          <p>国漫、日漫、原创短片分区清晰，番剧详情页完整收录制作信息、声优表、播出集数与相关推荐，方便一次看全。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">💬</div>
+          <h3>弹幕与短评</h3>
+          <p>可调节透明度与显示区域的弹幕系统，配合分集短评与角色应援榜，关掉弹幕是安静观影，打开弹幕是集体回忆。</p>
+        </article>
+        <article class="fcard">
+          <div class="icon" aria-hidden="true">📥</div>
+          <h3>离线缓存</h3>
+          <p>通勤路上没有信号也不慌，提前缓存想看的集数，成认动漫网站app支持清晰度分层下载与存储空间提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 新番日历 -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Schedule</span>
+          <h2>成认动漫网站app 新番日历与精选片单</h2>
+          <p>按下方的分类标签筛选你想看的类型。每一部作品的更新时间、集数进度与观众评分都由平台运营团队核对后同步。</p>
+        </div>
+      </div>
+      <div class="filters" id="filterBar" role="group" aria-label="番剧类型筛选">
+        <button class="chip on" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="guoman" type="button">国漫</button>
+        <button class="chip" data-cat="riman" type="button">日漫</button>
+        <button class="chip" data-cat="yuanchuang" type="button">原创</button>
+        <button class="chip" data-cat="shaonian" type="button">热血少年</button>
+      </div>
+      <div class="anime-grid" id="animeGrid">
+
+        <article class="acard" data-cat="guoman shaonian" data-title="青岚剑途">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/qinglan/600/800" alt="国漫《青岚剑途》海报，少年剑客立于山巅云海之上" loading="lazy" width="600" height="800">
+            <span class="tagline">每周六更新</span>
+            <span class="score">9.4</span>
+          </div>
+          <div class="body">
+            <h3>青岚剑途</h3>
+            <span class="meta">国漫 · 热血少年 · 更新至 18 集</span>
+            <p class="desc">山村少年背剑下山，在宗门试炼与江湖纷争中逐渐明白何谓守护。成认动漫网站app提供 1080P 与逐帧彩绘版本切换。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为青岚剑途点赞">👍 <span class="num">1284</span></button>
+              <button class="mini save" type="button" aria-label="收藏青岚剑途">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="riman shaonian" data-title="星港邮差">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/xinggang/600/800" alt="日漫《星港邮差》海报，宇宙邮递员骑着悬浮摩托穿越环形港口" loading="lazy" width="600" height="800">
+            <span class="tagline">每周四更新</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="body">
+            <h3>星港邮差</h3>
+            <span class="meta">日漫 · 科幻日常 · 更新至 11 集</span>
+            <p class="desc">在一座失重的港口城市里，一名年轻邮差负责投递跨越星域的信件。轻科幻设定与温柔作画成为本季口碑黑马。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为星港邮差点赞">👍 <span class="num">967</span></button>
+              <button class="mini save" type="button" aria-label="收藏星港邮差">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="guoman" data-title="山海食堂">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shanhai/600/800" alt="国漫《山海食堂》海报，夜色中的小食堂门口挂着暖黄灯笼" loading="lazy" width="600" height="800">
+            <span class="tagline">每周日更新</span>
+            <span class="score">9.6</span>
+          </div>
+          <div class="body">
+            <h3>山海食堂</h3>
+            <span class="meta">国漫 · 治愈美食 · 已完结 12 集</span>
+            <p class="desc">每集一位来自古籍的客人，点一道人间寻常菜。画面色调沉静，适合在成认动漫网站app开启离线缓存后慢慢看。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为山海食堂点赞">👍 <span class="num">2156</span></button>
+              <button class="mini save" type="button" aria-label="收藏山海食堂">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="yuanchuang" data-title="纸飞机少年">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/zhifeiji/600/800" alt="原创动画《纸飞机少年》海报，少年在天台放飞纸飞机，远处是黄昏城市" loading="lazy" width="600" height="800">
+            <span class="tagline">一次性放出</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="body">
+            <h3>纸飞机少年</h3>
+            <span class="meta">原创 · 校园成长 · 全 6 集</span>
+            <p class="desc">由成认动漫网站app原创工作室出品，讲述一支纸飞机比赛背后的少年心事。短剧形式，单集十二分钟，通勤时间刚好。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为纸飞机少年点赞">👍 <span class="num">742</span></button>
+              <button class="mini save" type="button" aria-label="收藏纸飞机少年">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="riman" data-title="雾港便利店">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/wugang/600/800" alt="日漫《雾港便利店》海报，深夜便利店灯光透过薄雾映在街面" loading="lazy" width="600" height="800">
+            <span class="tagline">每周五更新</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="body">
+            <h3>雾港便利店</h3>
+            <span class="meta">日漫 · 都市奇谭 · 更新至 9 集</span>
+            <p class="desc">夜班店员遇见的顾客都带着一段未说完的故事。单元剧结构便于随时进入，在成认动漫网站app上按集追更体验流畅。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为雾港便利店点赞">👍 <span class="num">833</span></button>
+              <button class="mini save" type="button" aria-label="收藏雾港便利店">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="guoman shaonian" data-title="铁脊长歌">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tieji/600/800" alt="国漫《铁脊长歌》海报，机械巨兽与骑兵在荒原上对峙" loading="lazy" width="600" height="800">
+            <span class="tagline">每周三更新</span>
+            <span class="score">9.2</span>
+          </div>
+          <div class="body">
+            <h3>铁脊长歌</h3>
+            <span class="meta">国漫 · 机甲战争 · 更新至 15 集</span>
+            <p class="desc">旧时代的机械遗骸被重新唤醒，少年技师带着残缺机体踏上征途。动作分镜与音效设计都属上乘。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为铁脊长歌点赞">👍 <span class="num">1425</span></button>
+              <button class="mini save" type="button" aria-label="收藏铁脊长歌">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="yuanchuang" data-title="旧唱片修理店">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/jiuchangpian/600/800" alt="原创动画《旧唱片修理店》海报，店内木架上摆满黑胶唱片" loading="lazy" width="600" height="800">
+            <span class="tagline">已完结</span>
+            <span class="score">8.9</span>
+          </div>
+          <div class="body">
+            <h3>旧唱片修理店</h3>
+            <span class="meta">原创 · 温情日常 · 全 8 集</span>
+            <p class="desc">一间不温不火的老店，修复的是唱片，也是记忆。成认动漫网站app对这部剧集提供多语言字幕与导演解说音轨。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为旧唱片修理店点赞">👍 <span class="num">615</span></button>
+              <button class="mini save" type="button" aria-label="收藏旧唱片修理店">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="acard" data-cat="riman shaonian" data-title="第七号机务组">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/jiwuzu/600/800" alt="日漫《第七号机务组》海报，机库中站着一排维修技师" loading="lazy" width="600" height="800">
+            <span class="tagline">每周二更新</span>
+            <span class="score">9.3</span>
+          </div>
+          <div class="body">
+            <h3>第七号机务组</h3>
+            <span class="meta">日漫 · 竞技团体 · 更新至 20 集</span>
+            <p class="desc">不是主角，而是修好主角机甲的那群人。以机务视角讲述的竞技故事，节奏紧凑，适合一口气连看。</p>
+            <div class="card-actions">
+              <button class="mini like" type="button" aria-label="为第七号机务组点赞">👍 <span class="num">1732</span></button>
+              <button class="mini save" type="button" aria-label="收藏第七号机务组">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的番剧，换个关键词试试，例如「剑途」「便利店」。</p>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" class="alt">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker">About</span>
+        <h2>关于成认动漫网站app：让追番回归内容本身</h2>
+        <p>成认动漫网站app诞生于一群从小守着电视等更新的动漫爱好者之手。我们相信，用户打开一个动漫应用，最想要的是「点开就能看、看完还想追」。因此，成认动漫网站app把播放体验、片库更新与内容秩序放在首位，而不是在首页堆满难以分辨的推荐位。</p>
+        <p>平台采用逐片授权与分集校验机制，每一条番剧信息都经过编辑复核；同时鼓励用户以分集短评、角色应援与创意二创的方式表达喜爱。在成认动漫网站app里，评论不吵闹，弹幕有分寸，番剧的论坛区更像一间安静的放映厅后台。</p>
+        <div class="metrics">
+          <div class="metric"><b>4800+</b><span>正版番剧与短片总量</span></div>
+          <div class="metric"><b>36万</b><span>日均活跃追番用户</span></div>
+          <div class="metric"><b>92%</b><span>新番更新准时率</span></div>
+          <div class="metric"><b>7×24</b><span>内容审核与技术支持</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://picsum.photos/seed/chengrenstudio/900/675" alt="成认动漫网站app内容团队在审片室校对番剧分镜与字幕时间轴" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 追番动态 -->
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Journal</span>
+          <h2>追番动态与社区热议</h2>
+          <p>来自成认动漫网站app编辑与用户的最新讨论，点击「展开讨论」查看大家的观点。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+
+        <article class="ncard">
+          <span class="ncat">新番观察</span>
+          <h3>《青岚剑途》后半程叙事提速，观众评分升至 9.4</h3>
+          <p>第十八集的山门告急段落把此前埋下的师承线索一次收束，节奏明显加快，弹幕区讨论热度冲上平台当日榜首。</p>
+          <div class="foot">
+            <span>编辑 · 沈砚 ・ 12 月 1 日</span>
+            <button class="linkbtn toggle-comment" type="button" aria-expanded="false">展开讨论</button>
+          </div>
+          <div class="comment-panel">
+            <p><span class="who">@夜航船：</span>这一集的打斗分镜真的是整季最好，回看了三遍。</p>
+            <p><span class="who">@橘子汽水：</span>更在意师徒线，希望后面别草草收尾。</p>
+            <p><span class="who">@铁匠铺阿元：</span>成认动漫网站app的1080P逐帧版把细节拉得很清楚，值得开。</p>
+          </div>
+        </article>
+
+        <article class="ncard">
+          <span class="ncat">口碑盘点</span>
+          <h3>《山海食堂》完结周：治愈系作品为何长尾如此稳定</h3>
+          <p>完结一个月后，这部剧集在成认动漫网站app的完播率仍保持在七成以上，许多用户把它作为睡前固定节目。</p>
+          <div class="foot">
+            <span>编辑 · 白露 ・ 11 月 28 日</span>
+            <button class="linkbtn toggle-comment" type="button" aria-expanded="false">展开讨论</button>
+          </div>
+          <div class="comment-panel">
+            <p><span class="who">@慢热型观众：</span>没有强冲突，但每集看完都踏实，很难得。</p>
+            <p><span class="who">@桂花糕：</span>希望平台继续做这类小体量原创，不用非要长篇。</p>
+          </div>
+        </article>
+
+        <article class="ncard">
+          <span class="ncat">功能更新</span>
+          <h3>成认动漫网站app 5.2 版本上线：离线缓存提速与追番提醒</h3>
+          <p>新版优化了弱网环境下的分片下载策略，并新增按更新日自动提醒的功能，用户可在番剧详情页一键开启。</p>
+          <div class="foot">
+            <span>官方公告 ・ 11 月 24 日</span>
+            <button class="linkbtn toggle-comment" type="button" aria-expanded="false">展开讨论</button>
+          </div>
+          <div class="comment-panel">
+            <p><span class="who">@地铁通勤党：</span>下载速度肉眼可见变快了，早高峰也能缓存完一集。</p>
+            <p><span class="who">@小满：</span>追番提醒终于不用手动记时间，省事。</p>
+            <p><span class="who">@半糖去冰：</span>希望后续能自定义提醒提前多久，比如提前十分钟。</p>
+          </div>
+        </article>
+
+        <article class="ncard">
+          <span class="ncat">角色应援</span>
+          <h3>《第七号机务组》机甲维修师人气反超主角</h3>
+          <p>在成认动漫网站app的角色应援榜上，负责主修的技师角色连续两周位居第一，观众偏爱「幕后英雄」视角。</p>
+          <div class="foot">
+            <span>编辑 · 江桓 ・ 11 月 21 日</span>
+            <button class="linkbtn toggle-comment" type="button" aria-expanded="false">展开讨论</button>
+          </div>
+          <div class="comment-panel">
+            <p><span class="who">@扳手与咖啡：</span>这种把专业细节讲清楚的团体番，看起来特别过瘾。</p>
+            <p><span class="who">@纸片人研究所：</span>应援榜机制做得挺干净，没有刷票空间。</p>
+          </div>
+        </article>
+
+        <article class="ncard">
+          <span class="ncat">原创计划</span>
+          <h3>成认动漫网站app原创短片征集开启：面向校园作者</h3>
+          <p>平台开放新一期原创短片投稿通道，入选作品将在成认动漫网站app首页专题展映，并获得制作支持与字幕本地化协助。</p>
+          <div class="foot">
+            <span>官方公告 ・ 11 月 18 日</span>
+            <button class="linkbtn toggle-comment" type="button" aria-expanded="false">展开讨论</button>
+          </div>
+          <div class="comment-panel">
+            <p><span class="who">@画室在逃选手：</span>已准备提交毕业短片，希望有机会被更多人看到。</p>
+            <p><span class="who">@三维建模阿琪：</span>建议征集页面把技术要求写得更细一点。</p>
+          </div>
+        </article>
+
+        <article class="ncard">
+          <span class="ncat">观看技巧</span>
+          <h3>如何用成认动漫网站app把追番时间压到十五分钟</h3>
+          <p>善用追番提醒、离线缓存与「只看更新」筛选，可以显著降低找片与等待的时间成本，把碎片时间留给正剧。</p>
+          <div class="foot">
+            <span>编辑 · 何子安 ・ 11 月 15 日</span>
+            <button class="linkbtn toggle-comment" type="button" aria-expanded="false">展开讨论</button>
+          </div>
+          <div class="comment-panel">
+            <p><span class="who">@夜行班车：</span>「只看更新」这个筛选真的救命，不用翻半天。</p>
+            <p><span class="who">@猫薄荷：</span>要是能多个按集数排序就更好了。</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head" style="justify-content:center;text-align:center;">
+        <div>
+          <span class="kicker">FAQ</span>
+          <h2>关于成认动漫网站app的常见问题</h2>
+          <p style="margin-inline:auto;">下载、观看、缓存与账号相关的疑问，都在这里集中解答。</p>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">成认动漫网站app支持哪些设备与系统版本？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>成认动漫网站app提供 iOS 与 Android 两个正式版本，iOS 推荐 15 及以上系统，Android 推荐 10 及以上系统。应用同时适配平板横屏与大屏折叠设备，账户数据在设备之间实时同步，换机后可自动恢复追番列表与观看进度。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">在线观看与离线缓存有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>在线观看通过流媒体分片加载，适合网络稳定的场景；离线缓存会把选中的集数下载到本地，适合通勤与出行。成认动漫网站app允许对不同集数选择不同清晰度，缓存内容在有效期内的观看体验与在线一致，并支持后台继续下载。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">番剧更新时间会不会延迟？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>平台与版权方约定同步窗口，正常情况下新番在授权时间点上线。赶上台风、跨区传输等意外情况时，成认动漫网站app会在番剧详情页给出预计恢复时间，并同步推送通知，避免用户反复刷新等待。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">弹幕与评论的内容如何管理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>成认动漫网站app采用关键词过滤与人工复核相结合的方式，用户也可以对不良内容直接举报。每条弹幕都绑定账号，违规处理结果可查询。评论区的分集短评按时间与热度双通道排序，方便快速了解剧集风评。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">我的追番列表会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="ans"><p>追番列表、收藏与观看进度均保存在云端账户中，只要记住登录方式就能一键恢复。建议在成认动漫网站app设置页绑定手机号或邮箱，避免更换设备后因密码遗忘导致数据无法找回。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 加入 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入成认动漫网站app，把下一部好番留给明天</h2>
+        <p>留下你的邮箱，我们会在每月新番上线前发送一份片单速览，包含值得关注的原创新作、口碑续作与播出时间提醒。随时可以退订。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱，例如 name@example.com" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅新番速览</button>
+        </form>
+        <div class="sub-msg" id="subMsg" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#home" aria-label="成认动漫网站app 页脚返回首页">
+          <span class="logo-mark" aria-hidden="true">成</span>
+          <span>成认动漫网站app<span style="display:block;font-size:.62rem;font-weight:600;letter-spacing:.14em;">ANIME · APP</span></span>
+        </a>
+        <p>成认动漫网站app是一个专注正版动漫与国漫追番的移动观影平台，提供高清在线观看、离线缓存、弹幕互动与创作者社区服务，让每一次追番都有温度。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#schedule">新番日历</a></li>
+          <li><a href="#journal">追番动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专区</h4>
+        <ul>
+          <li><a href="#schedule">国漫精选</a></li>
+          <li><a href="#schedule">日漫同步</a></li>
+          <li><a href="#schedule">原创短片</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="#join">商务合作</a></li>
+          <li><a href="#join">原创投稿</a></li>
+          <li><a href="#join">内容举报</a></li>
+          <li><a href="#about">关于平台</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成认动漫网站app 版权所有</span>
+      <span>正版内容合作 · 高清流畅观影 · 移动追番首选</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 2. Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 3. 顶部与英雄区下载按钮 */
+  function handleDownload(){
+    showToast('正在前往成认动漫网站app下载页…');
+  }
+  document.getElementById('topCta').addEventListener('click', handleDownload);
+  document.getElementById('heroDownload').addEventListener('click', handleDownload);
+
+  /* 4. 类型筛选 + 关键词搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#animeGrid .acard'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '').split(' ');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || cats.indexOf(currentCat) > -1;
+      var kwOk = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 5. 点赞与收藏状态切换 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这部番剧点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入追番收藏' : '已移出追番收藏');
+    });
+  });
+
+  /* 6. 评论展开折叠 */
+  document.querySelectorAll('.toggle-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.closest('.ncard').querySelector('.comment-panel');
+      var open = panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起讨论' : '展开讨论';
+    });
+  });
+
+  /* 7. FAQ 折叠 */
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq').forEach(function(f){
+        f.classList.remove('open');
+        f.querySelector('button').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 8. 邮箱订阅 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      subMsg.textContent = '邮箱格式好像不太对，请再检查一下。';
+      subMsg.style.color = '#ffc4a8';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！每月新番速览会发送到 ' + val;
+    subMsg.style.color = '#ffe0a3';
+    showToast('订阅成功，感谢关注成认动漫网站app');
+    subEmail.value = '';
+  });
+
+  /* 9. 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAs = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+    var pos = window.scrollY + 140;
+    var currentId = 'home';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navAs.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
